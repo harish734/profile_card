@@ -17,6 +17,13 @@ const userDetail = [
     online: false,
   },
   {
+    name: "Gokul",
+    age: 28,
+    role: "MERN Developer",
+    img: "images/1.jpg",
+    online: true,
+  },
+  {
     name: "Vasanth",
     age: 20,
     role: "UI/UX Designer",

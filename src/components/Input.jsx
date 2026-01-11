@@ -18,7 +18,7 @@ export const Input = () => {
         <label htmlFor="profile">Choose Profile:</label>
         <input type="file" accept="image/*" id="profile" />
       </form>
-      <button className="createBtn">Create</button>
+      <button className="createBtn" type="submit">Create</button>
       <Link to="/"><button>Back To Home</button></Link>
     </div>
   );
